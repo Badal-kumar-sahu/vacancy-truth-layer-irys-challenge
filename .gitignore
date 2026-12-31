@@ -1,0 +1,28 @@
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
