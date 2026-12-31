@@ -1,10 +1,10 @@
-# Vacancy Truth Layer
+﻿# Vacancy Truth Layer
 ### Investigating Vacancy State Drift in the Online Recruitment Ecosystem
 
-**IRYS Challenge 01 — Prove the Value**  
+**IRYS Challenge 01 â€” Prove the Value**  
 **Research date:** 31 December 2026  
 **Author:** Badal Kumar Sahu  
-**Project status:** Research and product validation concept
+**Project status:** Local Streamlit prototype. Uses demonstration data and manual status updates; live ATS and job-board integrations are not implemented.
 
 ---
 
@@ -39,19 +39,19 @@ As a result, job seekers may encounter advertisements that no longer accurately 
 
 This project contains three connected investigations.
 
-### Investigation 001 — Vacancy State Drift
+### Investigation 001 â€” Vacancy State Drift
 
 Examines the underlying problem, recruitment publishing workflows, available evidence, and the distinction between outdated listings and intentional ghost jobs.
 
 **Key outcome:** Defined a vacancy-status taxonomy and identified an opportunity for evidence-based status verification.
 
-### Investigation 002 — Market Gap and Product Validation
+### Investigation 002 â€” Market Gap and Product Validation
 
 Examines existing products, substitutes, potential customers, technical feasibility, commercial assumptions, and possible go-to-market strategies.
 
 **Key outcome:** Recommends starting with an employer-facing vacancy synchronization monitoring service rather than a broad candidate-facing trust score.
 
-### Investigation 003 — AI Research Tool Evaluation
+### Investigation 003 â€” AI Research Tool Evaluation
 
 Documents how AI-assisted research supported problem discovery, market analysis, critique, and synthesis.
 
@@ -98,8 +98,8 @@ The recommended next step is a small, employer-authorized pilot.
 
 **Proposed pilot design:**
 
-- Recruit 3–5 participating employers.
-- Monitor approximately 100–200 requisitions.
+- Recruit 3â€“5 participating employers.
+- Monitor approximately 100â€“200 requisitions.
 - Compare authorized ATS records with employer career pages and selected destinations.
 - Record status mismatches and supporting evidence.
 - Measure detection latency and correction time.
@@ -175,15 +175,15 @@ The research draws on publicly available material, including:
 - [Google Indexing API](https://developers.google.com/search/apis/indexing-api/v3/using-api)
 - [Greenhouse Job Board API](https://developers.greenhouse.io/job-board.html)
 - [Indeed Job Sync API](https://docs.indeed.com/job-sync-api)
-- [U.S. Bureau of Labor Statistics — JOLTS](https://www.bls.gov/jlt/)
-- [Schema.org — JobPosting](https://schema.org/JobPosting)
+- [U.S. Bureau of Labor Statistics â€” JOLTS](https://www.bls.gov/jlt/)
+- [Schema.org â€” JobPosting](https://schema.org/JobPosting)
 - [arXiv Research](https://arxiv.org/)
 
 Additional source details and research-specific references will be maintained in the `evidence/` directory.
 
 ## 12. Challenge Context
 
-**Challenge:** IRYS Challenge 01 — Prove the Value  
+**Challenge:** IRYS Challenge 01 â€” Prove the Value  
 **Theme:** AI-assisted research and product opportunity discovery  
 **Research focus:** Recruitment technology and vacancy-status reliability  
 **Author:** Badal Kumar Sahu
@@ -198,4 +198,5 @@ The opportunity is not to label every outdated job advertisement as fake.
 
 It is to help employers establish, communicate, and maintain more reliable vacancy-status information across the recruitment ecosystem.
 
-**Vacancy Truth Layer — Evidence before assumptions. Verification before trust.**
+**Vacancy Truth Layer â€” Evidence before assumptions. Verification before trust.**
+

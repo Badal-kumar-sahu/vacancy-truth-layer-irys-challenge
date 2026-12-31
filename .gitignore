@@ -26,3 +26,8 @@ build/
 *.log
 *.tmp
 *.bak
+
+# Local application databases
+data/*.db
+data/*.sqlite
+data/*.sqlite3
