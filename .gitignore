@@ -31,3 +31,11 @@ build/
 data/*.db
 data/*.sqlite
 data/*.sqlite3
+
+# Local backend database
+backend/*.db
+
+# Local environment secrets
+backend/env.txt
+backend/.env*
+frontend/.env*
